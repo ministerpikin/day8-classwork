@@ -4,4 +4,4 @@ metadata:
   name: nimc-demo
   labels:
     name: nimc-demo
-    environment: training
+    environment: production
